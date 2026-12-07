@@ -5,7 +5,7 @@ I build scalable software products and lead the teams behind them. With **15+ ye
 
 Currently **CTO at Spiderbytes Studio**, overseeing mobile, server and blockchain products. Previously **Solution Architect at Dubizzle Labs**, helping deliver applications used by millions of people across Dubizzle, Bayut, Zameen, OLX and other regional brands.
 
-[LinkedIn](https://www.linkedin.com/in/ahmad-bilal-20748859/) · [Email](mailto:hafiz.bilal17@gmail.com) · Lahore, Pakistan
+[Spider Bytes Studio Portfolio](https://apps.spiderbytestudios.io/) · [LinkedIn](https://www.linkedin.com/in/ahmad-bilal-20748859/) · [Email](mailto:hafiz.bilal17@gmail.com) · Lahore, Pakistan
 
 ## Engineering impact
 
